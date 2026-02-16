@@ -1,0 +1,16 @@
+
+.governance-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.governance-highlight {
+    background: var(--primary);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.governance-highlight h2 {
+    margin-bottom: 15px;
+}

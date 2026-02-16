@@ -1,0 +1,21 @@
+
+.report-summary {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.report-card {
+    border-left: 6px solid var(--primary);
+}
+
+.report-stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.stat-box h3 {
+    color: var(--primary);
+    font-size: 2rem;
+}

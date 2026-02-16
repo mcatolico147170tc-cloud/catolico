@@ -1,0 +1,20 @@
+/* ================================
+   CAMPUSES PAGE
+================================= */
+
+.campus-card {
+    position: relative;
+}
+
+.campus-location {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.map-placeholder {
+    background: #ddd;
+    height: 180px;
+    border-radius: 8px;
+    margin-top: 15px;
+}

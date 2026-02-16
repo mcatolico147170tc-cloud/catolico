@@ -1,0 +1,40 @@
+/* ================================
+   POLICIES PAGE STYLES
+================================= */
+
+.policy-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.policy-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.policy-item {
+    background: #fff;
+    padding: 25px;
+    border-left: 6px solid var(--primary);
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.policy-item:hover {
+    transform: translateY(-4px);
+}
+
+.policy-item h3 {
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+.policy-category {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
